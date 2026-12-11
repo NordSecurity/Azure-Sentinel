@@ -1,0 +1,106 @@
+[
+  {
+    "category": "login",
+    "type": "login",
+    "action": "user_login_failed",
+    "client_type": "extension",
+    "created_at": 1764755112,
+    "inserted_at": 1764755113,
+    "organization_uuid": "77bcebda-f18b-40b0-a309-a901c4c8ae90",
+    "initiator": {
+      "type": "user",
+      "uuid": "8b6de127-e0e2-47ca-8735-2e010a2d381f",
+      "email": "sanitized@sanitized.com",
+      "msp_uuid": ""
+    },
+    "mode": "online",
+    "device": {
+      "ip_address": "203.0.113.10",
+      "geo_location": "LT",
+      "name": "Chrome",
+      "os_name": "macOS",
+      "os_version": "15.1"
+    },
+    "application": {
+      "app_name": "NordPass extension",
+      "app_version": "6.12.4"
+    },
+    "metadata": {
+      "provider": "password"
+    }
+  },
+  {
+    "category": "vault",
+    "type": "item_actions",
+    "action": "items_deleted",
+    "client_type": "webvault",
+    "created_at": 1764755230,
+    "inserted_at": 1764755231,
+    "organization_uuid": "77bcebda-f18b-40b0-a309-a901c4c8ae90",
+    "initiator": {
+      "type": "user",
+      "uuid": "8b6de127-e0e2-47ca-8735-2e010a2d381f",
+      "email": "sanitized@sanitized.com",
+      "msp_uuid": ""
+    },
+    "mode": "online",
+    "device": {
+      "ip_address": "203.0.113.10",
+      "geo_location": "LT",
+      "name": "Firefox",
+      "os_name": "Windows",
+      "os_version": "11"
+    },
+    "application": {
+      "app_name": "NordPass web vault",
+      "app_version": "4.3.0"
+    },
+    "metadata": {
+      "items": [
+        {
+          "item_id": "f2793260-f5a6-11ef-9dc5-8ea8f72e9d50",
+          "type": "item"
+        },
+        {
+          "item_id": "b5335070-f5a6-11ef-9dc5-8ea8f72e9d50",
+          "type": "item"
+        }
+      ]
+    }
+  },
+  {
+    "category": "admin",
+    "type": "access",
+    "action": "user_status_updated",
+    "client_type": "panel",
+    "created_at": 1764755400,
+    "inserted_at": 1764755401,
+    "organization_uuid": "77bcebda-f18b-40b0-a309-a901c4c8ae90",
+    "initiator": {
+      "type": "user",
+      "uuid": "3f0c9a52-6f1e-4d0b-9a77-0c1e6c1f2b11",
+      "email": "sanitized@sanitized.com",
+      "msp_uuid": ""
+    },
+    "mode": "online",
+    "device": {
+      "ip_address": "198.51.100.7",
+      "geo_location": "US",
+      "name": "Chrome",
+      "os_name": "macOS",
+      "os_version": "15.1"
+    },
+    "application": {
+      "app_name": "NordPass Admin Panel",
+      "app_version": "2.80.0"
+    },
+    "metadata": {
+      "users": [
+        {
+          "email": "sanitized@sanitized.com",
+          "status": "suspended"
+        }
+      ]
+    }
+  }
+]

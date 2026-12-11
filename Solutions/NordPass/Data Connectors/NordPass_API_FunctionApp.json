@@ -1,9 +1,8 @@
 {
     "id": "NordPass",
-    "title": "NordPass",
+    "title": "[Deprecated] NordPass",
     "publisher": "NordPass",
-    "descriptionMarkdown": "Integrating NordPass with Microsoft Sentinel SIEM via the API will allow you to automatically transfer Activity Log data from NordPass to Microsoft Sentinel and get real-time insights, such as item activity, all login attempts, and security notifications.",
-    "additionalRequirementBanner":"These queries are dependent on a parser based on a Kusto Function deployed as part of the solution.",
+    "descriptionMarkdown": "Integrating NordPass with Microsoft Sentinel SIEM via the API will allow you to automatically transfer Activity Log data from NordPass to Microsoft Sentinel and get real-time insights, such as item activity, all login attempts, and security notifications.\n\n<p><span style='color:red; font-weight:bold;'>NOTE</span>: This data connector is deprecated. Use the **NordPass (Serverless)** data connector instead.</p>",
     "graphQueries": [
         {
             "metricName": "Total data received",
